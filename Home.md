@@ -17,7 +17,7 @@ This program is intended for non-CFW users to reverse Mass Outbreak (MO) and Mas
 
 _EtumrepMMO can solve the group seed with 2-3 of the first 4 Pokémon, but this will fail if the first Pokémon generated is not one of the 2-3. Since it's very difficult to tell which one is the first Pokémon, checking all 4 is recommended._
 
-## Getting the path:
+## Getting the Path
 - Refer to the [PermuteMMO wiki](https://github.com/kwsch/PermuteMMO/wiki) for generating a `spawner.json`. Open this in a text editor.
 - Fill in the group seed you got from the previous step.
 - Fill in the species number (National Dex).
@@ -25,5 +25,5 @@ _EtumrepMMO can solve the group seed with 2-3 of the first 4 Pokémon, but this 
     - Leave BonusTable as 0 if you don't have a bonus table.
     - Leave both BaseTable and BonusTable as 0 if you are doing a regular MO.
 
-## Following the path:
+## Following the Path
 - Refer to the [PermuteMMO wiki](https://github.com/kwsch/PermuteMMO/wiki#interpreting-output) for how to interpret the output.
