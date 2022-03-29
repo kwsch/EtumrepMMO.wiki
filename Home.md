@@ -24,6 +24,7 @@ _EtumrepMMO can solve the group seed with 2-3 of the first 4 Pokémon, but this 
 - For MMOs, find the encounter table hashes in [Encounters_NHO.txt](https://gist.github.com/Lusamine/eaf012b35bfde9c15905c811d5d8fb5a) and fill it in for the BaseTable and BonusTable.
     - Leave BonusTable as 0 if you don't have a bonus table.
     - Leave both BaseTable and BonusTable as 0 if you are doing a regular MO.
+- Run PermuteMMO.ConsoleApp.exe to visualize paths.
 
 ## Following the Path
 - Refer to the [PermuteMMO wiki](https://github.com/kwsch/PermuteMMO/wiki#interpreting-output) for how to interpret the output.
