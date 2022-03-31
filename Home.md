@@ -4,6 +4,7 @@ This program is intended for non-CFW users to reverse Mass Outbreak (MO) and Mas
 ### Requirements  
 - The use of another CFW console to obtain Pokémon data through trade.
 - [.NET Runtime 6.0.3 for your specific OS](https://dotnet.microsoft.com/en-us/download/dotnet/6.0).
+- [Microsoft Visual C++ Redistributable](https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 
 ## Getting the Group Seed  
 - Find a Mass Outbreak or Massive Mass Outbreak of interest. The first 4 Pokémon present should be nonshiny.
