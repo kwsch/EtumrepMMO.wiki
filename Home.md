@@ -7,16 +7,16 @@ This program is intended for non-CFW users to reverse Mass Outbreak (MO) and Mas
 - [Microsoft Visual C++ Redistributable for your specific OS](https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170).
 
 ## Getting the Group Seed  
-- Find a Mass Outbreak or Massive Mass Outbreak of interest. The first 4 Pokémon present should be nonshiny.
+- Find a Mass Outbreak or Massive Mass Outbreak of interest. 
 - Save your game before touching anything in the outbreak. Do not save the game anymore after this.
 - Count the number of Pokémon in the first wave and second wave (if applicable) of your outbreak. If this is an MMO, note the species generated in the second bonus wave.
 - Catch the first 4 Pokémon that were already present; alternatively, if you caught them in the previous step, make sure you know which ones they are.
 - Go back to Jubilife Village and enter trade with the CFW console to get the .pa8 files for the 4 Pokémon.
 - Reset your game.
 - Create a folder named `mons` where the console app executable is. Place all 4 pa8 files in the `mons` folder. You shouldn't have any other files in there.
-- Run EtumrepMMO.ConsoleApp.exe. Take note of your group seed.
+- Run EtumrepMMO.ConsoleApp.exe. Take note of your group seed.  
 
-_EtumrepMMO can solve the group seed with 2-3 of the first 4 Pokémon, but this will fail if the first Pokémon generated is not one of the 2-3. Since it's very difficult to tell which one is the first Pokémon, checking all 4 is recommended._
+_EtumrepMMO can solve the group seed with 2-3 of the first 4 Pokémon, but this will fail if the first Pokémon generated is not one of the 2-3. Since it's very difficult to tell which one is the first Pokémon, checking all 4 is recommended. The program works best if the first 4 Pokémon present are nonshiny. If you have a shiny Pokémon, the program will still attempt to find the seed, but there is a higher chance it will fail since shiny Pokémon are not solved._
 
 ## Getting the Path
 - Refer to the [PermuteMMO wiki](https://github.com/kwsch/PermuteMMO/wiki) for generating a `spawner.json`. Open this in a text editor.
