@@ -41,4 +41,6 @@ _EtumrepMMO can solve the group seed with 2-3 of the first 4 Pokémon, but this 
 - If it is a multi-spawner, catch everything present and put them in the `mons` folder.
 - If it is a single-spawner, catch the Pokémon present and use sleep cycles at camp to generate further Pokémon. Catch at least one additional Pokémon. Put all of these in the `mons` folder.
 - Run EtumrepMMO.ConsoleApp.exe. Take note of your group seed.  
+
+### Getting the Path
 - You will need to use your calculator app of choice to predict further spawns with the group seed. This is not handled within this program.
