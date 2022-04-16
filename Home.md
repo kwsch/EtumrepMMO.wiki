@@ -6,7 +6,7 @@ This program is intended for non-CFW users to reverse Pokémon seeds for RNG man
 
 ### Requirements  
 - The use of another CFW console to obtain Pokémon data through trade.
-- [.NET Runtime 6.0.3](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) for your specific OS.
+- [.NET Runtime 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) for your specific OS.
 - [Microsoft Visual C++ Redistributable](https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170) for your specific OS.
 
 # Mass Outbreaks and Massive Mass Outbreaks  
